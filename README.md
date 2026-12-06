@@ -1,35 +1,29 @@
 <!-- ==========================================================
      SOKHONPUTHY TOUCH | GITHUB PROFILE
-     Professional Developer Portfolio
-     Theme: Midnight Blue + Electric Violet
+     Theme: Wine + Crimson + Soft Rose (matches my portfolio)
+     Animated assets live in /assets (hero, marquee, impact, flow)
      ========================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080C18,45:1D4ED8,100:7C3AED&height=230&section=header&text=Sokhonputhy%20TOUCH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=IT%20Service%20Administrator%20%7C%20Digital%20Builder&descAlignY=58&descSize=16&animation=fadeIn" alt="Sokhonputhy TOUCH banner" />
+<img width="100%" src="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/main/assets/hero.svg" alt="Sokhonputhy TOUCH, IT Service Administrator at Comin Khmere" />
+
+<img width="100%" src="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/main/assets/marquee.svg" alt="Power Apps, Power Automate, SharePoint, Power BI, Microsoft 365, TypeScript, React, HTML, CSS, Figma, Git, Vercel, Cloudflare Pages" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=750&lines=Engineering+Practical+Solutions.;Building+Smarter+Business+Workflows.;Exploring+Microsoft+Power+Platform.;Turning+Ideas+Into+Digital+Impact." alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=FB7185&center=true&vCenter=true&width=750&lines=Digital+transformation+%26+business+process+automation;Microsoft+Power+Platform+%7C+Power+Apps+%7C+Power+Automate;SharePoint+%7C+Power+BI+%7C+AI-assisted+workflows;Practical+web+engineering+from+Phnom+Penh" alt="Typing animation" />
 
 <br/><br/>
 
-<a href="https://touch-sokhonputhy.pages.dev/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/sokhonputhy-touch-b0511a335/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://t.me/PUTHY_13">
-<img src="https://img.shields.io/badge/TELEGRAM-Message%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-</a>
-<a href="mailto:touchsokhonputhy@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+<a href="https://touch-sokhonputhy.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-BE123C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/sokhonputhy-touch-b0511a335/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-9F1239?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://t.me/PUTHY_13"><img src="https://img.shields.io/badge/TELEGRAM-Message%20Me-E11D48?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="mailto:touchsokhonputhy@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact%20Me-F43F5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=touch-sokhonputhy&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=touch-sokhonputhy&style=flat-square&color=E11D48&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
@@ -37,84 +31,42 @@
 
 ## 👋 About Me
 
-<table>
-<tr>
-<td width="65%" valign="top">
+I'm an **IT Service Administrator at Comin Khmere** in Phnom Penh, Cambodia, and a Bachelor of Information Technology student at the **Royal University of Phnom Penh (RUPP)**.
 
-### Hello, I'm Sokhonputhy TOUCH!
+My work connects reliable IT operations with business automation. I build internal apps and workflows with the Microsoft Power Platform, explore AI-assisted systems, and design web experiences that are simple to use.
 
-I'm an IT professional and Information Technology student based in Phnom Penh, Cambodia.
+> *Engineering practical solutions. Enabling smarter workflows. Creating digital impact.*
 
-Currently working as an **IT Service Administrator at Comin Khmere**, with an interest in digital transformation, business process automation, Microsoft Power Platform, and software development.
-
-I enjoy understanding business challenges and turning them into practical technology solutions.
-
-**What I enjoy doing:**
-
-- ⚡ Automating repetitive business processes.
-- 🏗️ Building useful business applications.
-- 🌐 Developing software and digital platforms.
-- 🤖 Exploring AI-assisted development.
-- 🎨 Designing intuitive user experiences.
-- 🌏 Collaborating across teams and regions.
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-**📍 Phnom Penh, Cambodia** 🇰🇭
-
-**🎓 Royal University of Phnom Penh**
-
-**💻 Information Technology**
-
-**🏢 Comin Khmere**
-
-</td>
-</tr>
-</table>
-
-> "Engineering practical solutions. Enabling smarter workflows. Creating digital impact."
+<div align="center">
+<img width="100%" src="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/main/assets/impact.svg" alt="2 countries, 4 Power Platform tools, 3 live websites" />
+</div>
 
 ---
 
-## 💼 Professional Experience
+## ⚡ Power Platform & Digital Transformation
+
+<div align="center">
+<img width="100%" src="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/main/assets/flow.svg" alt="Power Apps, Power Automate, SharePoint and Power BI" />
+</div>
+
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 IT Service Administration
+### 🏢 Comin Khmere Digital Transformation
 
-**Comin Khmere**
+Internal operations workflows built with **Power Apps, Power Automate, SharePoint, and Power BI**, replacing manual processes with digital ones.
 
-Working across IT operations, user support, Microsoft 365, and internal business technology solutions.
-
-**Areas of involvement**
-
-- IT service and user support.
-- Microsoft 365 environment.
-- Internal business applications.
-- Power Platform development.
-- Business process improvement.
-- Cross-department collaboration.
+<sub>Internal company project. Confidential details are not published.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🌏 Regional Digital Transformation
+### 🌏 Laos Rollout (Cambodia 🇰🇭 → Laos 🇱🇦)
 
-**Cambodia 🇰🇭 → Laos 🇱🇦**
-
-Contributing to the Comin Khmere Digital Finance Forms implementation and rollout with the Comin Laos team.
-
-**Areas of involvement**
-
-- Power Apps implementation.
-- Power Automate workflows.
-- SharePoint integration.
-- Digital finance forms.
-- Testing and process validation.
-- Regional knowledge sharing.
+Regional Finance digital workflows, including the Digital Finance Forms implementation and rollout with the Comin Laos team: Power Apps, Power Automate, SharePoint integration, testing, and process validation.
 
 </td>
 </tr>
@@ -130,225 +82,113 @@ Contributing to the Comin Khmere Digital Finance Forms implementation and rollou
 
 ### 🌍 WisGO
 
-**Travel Technology · Startup**
+Cambodia adventure and AI-assisted travel discovery platform, plus a UYFC entrepreneurship showcase.
 
-A Cambodia adventure and AI-assisted travel discovery platform focused on connecting travelers with local experiences.
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/AI--assisted-BE123C?style=flat-square" alt="AI-assisted"/>
 
-**Focus**
-- Local travel discovery.
-- Cambodian destinations.
-- Local experiences.
-- Tourism technology.
-- Entrepreneurship.
-
-<a href="https://wis-go.vercel.app/">
-<img src="https://img.shields.io/badge/Visit%20WisGO-2563EB?style=for-the-badge" alt="Visit WisGO"/>
-</a>
+<a href="https://wis-go.vercel.app/"><img src="https://img.shields.io/badge/Visit%20WisGO-BE123C?style=for-the-badge" alt="Visit WisGO"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ Digital Finance Forms
+### 🏆 Portfolio of DASLY
 
-**Business Automation · Power Platform**
+Achievement showcase website built for **Mr. Lysorng Suon**, presenting his professional achievements.
 
-An internal digital transformation initiative to improve finance operations and replace manual workflows.
+<img src="https://img.shields.io/badge/Web%20Development-BE123C?style=flat-square" alt="Web development"/>
+<img src="https://img.shields.io/badge/UI%2FUX-9F1239?style=flat-square" alt="UI/UX"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
 
-**Technology**
-- Power Apps
-- Power Automate
-- SharePoint
-- Microsoft 365
-
-<sub>Internal company project. Confidential implementation details are not published.</sub>
+<a href="https://lysorng-suon.vercel.app/"><img src="https://img.shields.io/badge/Visit%20DASLY-BE123C?style=for-the-badge" alt="Visit DASLY"/></a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 📊 Portfolio of DASLY
-
-**Web Development · Portfolio**
-
-A professional achievement showcase website developed for Mr. Lysorng Suon.
-
-**Focus**
-- Portfolio presentation.
-- Professional achievements.
-- Web development.
-- UI/UX design.
-
-<a href="https://lysorng-suon.vercel.app/">
-<img src="https://img.shields.io/badge/Visit%20DASLY-2563EB?style=for-the-badge" alt="Visit DASLY"/>
-</a>
-
-</td>
 <td width="50%" valign="top">
 
 ### 🛒 P-TECH E-commerce
 
-**Full-stack Development**
+A web e-commerce project: product browsing and storefront pages built as a front-end project.
 
-An academic e-commerce development project.
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS"/>
 
-**Technology**
-- JavaScript
-- Node.js
-- Express.js
-- MySQL
-- Docker
+<a href="https://github.com/touch-sokhonputhy/P-TECH"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View P-TECH repository"/></a>
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 💡 Innovation & Experiments
+### 💼 Personal Portfolio
 
-**Automation · AI · Development**
+My own portfolio: IT service, digital transformation, and web engineering in one place.
 
-Exploring practical technology ideas and experimenting with new development tools: AI-assisted applications, workflow automation, a smart desk controller, UI/UX prototyping, and personal productivity tools.
+<img src="https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Pages"/>
+
+<a href="https://touch-sokhonputhy.pages.dev/"><img src="https://img.shields.io/badge/Open%20Portfolio-BE123C?style=for-the-badge" alt="Open portfolio"/></a>
 
 </td>
 </tr>
 </table>
 
+<!-- Verified your P-TECH stack? Add it to the P-TECH card above, e.g.:
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> -->
+
 ---
 
 ## 🧰 Technology Stack
 
-### Microsoft Power Platform & Business Solutions
-
-<div align="center">
+**Microsoft Power Platform & Business Solutions**
 
 <img src="https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Apps"/>
 <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" alt="Power Automate"/>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-
 <img src="https://img.shields.io/badge/SharePoint-038387?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" alt="SharePoint"/>
 <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft 365"/>
 
-</div>
+**Web Development & Design**
 
-### Programming & Web Development
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mysql,docker" alt="Programming and web development"/>
-
-</div>
-
-### Development Tools & Design
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel" alt="Development tools and design"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva"/>
-<img src="https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=capcut&logoColor=white" alt="CapCut"/>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="85%" src="https://streak-stats.demolab.com?user=touch-sokhonputhy&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-</div>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,git,github,vscode,figma,vercel,cloudflare&theme=dark" alt="Web development and design tools"/>
 
 ---
 
 ## 🐍 Contribution Journey
 
 <div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/output/snake-red-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/output/snake-red-light.svg" />
+  <img width="100%" alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/touch-sokhonputhy/touch-sokhonputhy/output/snake-red-dark.svg" />
 </picture>
+</div>
 
+<div align="center">
+<img width="85%" src="https://streak-stats.demolab.com?user=touch-sokhonputhy&hide_border=true&background=00000000&ring=FB7185&fire=F43F5E&currStreakNum=FFE4E6&sideNums=FFE4E6&currStreakLabel=FB7185&sideLabels=FDA4AF&dates=C9A3A8" alt="GitHub streak"/>
 </div>
 
 ---
 
 ## 🎯 Currently Exploring
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ⚡ Power Platform
-
-Building business applications, digital forms, and automated approval workflows.
-
-### 🤖 AI & Automation
-
-Exploring AI-assisted development and intelligent workflow automation.
-
-### 💻 Full-stack Development
-
-Improving React, Node.js, APIs, and database architecture.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎨 UI/UX Design
-
-Creating intuitive, clean, and user-friendly digital experiences.
-
-### 🌏 Digital Innovation
-
-Developing practical technology solutions for business operations and collaboration.
-
-### 🚀 Entrepreneurship
-
-Learning how to turn technology ideas into useful products and services.
-
-</td>
-</tr>
-</table>
+- ⚡ **Power Platform:** business apps, digital forms, and automated approval workflows
+- 🤖 **AI and automation:** AI-assisted development and intelligent workflows
+- 💻 **Web engineering:** React, TypeScript, and clean, usable interfaces
+- 🚀 **Entrepreneurship:** turning technology ideas into useful products
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-I'm always interested in connecting with people who enjoy technology, innovation, collaboration, and building practical solutions.
+### Let's build something useful together
 
-<br/>
-
-<a href="https://touch-sokhonputhy.pages.dev/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/sokhonputhy-touch-b0511a335/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://t.me/PUTHY_13">
-<img src="https://img.shields.io/badge/Telegram-Message%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-</a>
-<a href="mailto:touchsokhonputhy@gmail.com">
-<img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+<a href="https://touch-sokhonputhy.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-BE123C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/sokhonputhy-touch-b0511a335/"><img src="https://img.shields.io/badge/LinkedIn-9F1239?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://t.me/PUTHY_13"><img src="https://img.shields.io/badge/Telegram-E11D48?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="mailto:touchsokhonputhy@gmail.com"><img src="https://img.shields.io/badge/Email-F43F5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-### Thanks for visiting my profile!
-
-**Always learning. Always building. Always improving.**
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1D4ED8,100:080C18&height=120&section=footer" alt="footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14080A,50:BE123C,100:FB7185&height=120&section=footer" alt="footer"/>
 
 </div>
-
-<!-- END OF PROFILE README -->
