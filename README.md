@@ -1,35 +1,94 @@
-# Hi, I'm Sokhonputhy TOUCH 👋
+<!-- HEADER BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Sokhonputhy%20TOUCH&fontSize=50&fontColor=ffffff&desc=IT%20Service%20Administrator%20%7C%20Digital%20Transformation%20%7C%20Power%20Platform%20%7C%20Web%20Engineering&descSize=16&descAlignY=68" width="100%" alt="Sokhonputhy TOUCH banner" />
 
-**IT Service Administrator at Comin Khmere** in Phnom Penh 🇰🇭
-I connect reliable IT operations with business automation, AI-assisted workflows, and practical web engineering.
-Bachelor of IT student at the Royal University of Phnom Penh (RUPP).
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Engineering+practical+solutions.;Enabling+smarter+workflows.;Creating+digital+impact." alt="Typing animation" />
+</p>
+
+## 🎯 About Me
+
+```js
+const puthy = {
+  role: "IT Service Administrator @ Comin Khmere",
+  education: "Bachelor of IT Student @ Royal University of Phnom Penh (RUPP)",
+  location: "Phnom Penh, Cambodia 🇰🇭",
+
+  building: [
+    "WisGO: Cambodia adventure & AI travel discovery platform",
+    "Digital transformation workflows for operations & Finance",
+  ],
+
+  focus: [
+    "Business process automation",
+    "Microsoft Power Platform",
+    "AI-assisted systems",
+    "Practical web engineering",
+  ],
+
+  tech: {
+    frontend: ["TypeScript", "React", "HTML", "CSS"],
+    automation: ["Power Apps", "Power Automate", "SharePoint", "Power BI"],
+    tools: ["Git", "GitHub", "VS Code", "Vercel"],
+  },
+};
+```
 
 > *Engineering practical solutions. Enabling smarter workflows. Creating digital impact.*
 
-## 🚀 What I do
-- **Digital transformation:** internal operations and regional Finance workflows (including a Laos rollout)
-- **Process automation:** Power Apps, Power Automate, SharePoint, Power BI
-- **Web engineering:** TypeScript, React, HTML/CSS
-- **AI-assisted systems:** practical use of AI in real workflows
+## 🚀 Featured Work
 
-## 📌 Featured work
-| Project | What it is |
+| Project | Description |
 |---|---|
-| [WisGO](https://wis-go.vercel.app/) | Cambodia adventure and AI travel discovery platform, plus a UYFC entrepreneurship showcase |
-| [Portfolio of DASLY](https://lysorng-suon.vercel.app/) | Achievement showcase website built for a client |
-| BAC II Calculator | Grade and score helper for Cambodian high school candidates |
-| Comin Khmere Digital Transformation | Power Platform workflows for operations and Finance (internal, private) |
+| 🌏 [**WisGO**](https://wis-go.vercel.app/) | Cambodia adventure and AI travel discovery platform, plus a UYFC entrepreneurship showcase |
+| 🏢 **Comin Khmere Digital Transformation & Laos Rollout** | Internal operations and regional Finance workflows built with Power Apps, Power Automate, SharePoint, and Power BI *(private / internal)* |
+| 🏆 [**Portfolio of DASLY**](https://lysorng-suon.vercel.app/) | Achievement showcase website built for Mr. Lysorng Suon |
 
-## 🛠 Tech & tools
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=flat&logo=powerapps&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat&logo=powerautomate&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=flat&logo=microsoftsharepoint&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+## 📬 Connect With Me
 
-## 📫 Let's connect
-[Portfolio](https://touch-sokhonputhy.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/sokhonputhy-touch-b0511a335/) · [Telegram](https://t.me/PUTHY_13) · [Email](mailto:touchsokhonputhy@gmail.com)
+<p>
+  <a href="https://touch-sokhonputhy.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-271516?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sokhonputhy-touch-b0511a335/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/PUTHY_13"><img src="https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:touchsokhonputhy@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,html,css,js,git,github,vscode,vercel,cloudflare&perline=10" alt="Dev tools" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/POWER_APPS-742774?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Apps" />
+  <img src="https://img.shields.io/badge/POWER_AUTOMATE-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" alt="Power Automate" />
+  <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/SHAREPOINT-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" alt="SharePoint" />
+  <img src="https://img.shields.io/badge/MICROSOFT_365-D83B01?style=for-the-badge&logo=microsoft365&logoColor=white" alt="Microsoft 365" />
+</p>
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=touch-sokhonputhy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=touch-sokhonputhy&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=touch-sokhonputhy&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=touch-sokhonputhy&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=touch-sokhonputhy&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="footer" />
+</p>
