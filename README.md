@@ -11,7 +11,7 @@
 const puthy = {
   role: "IT Service Administrator @ Comin Khmere",
   education: "Bachelor of IT Student @ Royal University of Phnom Penh (RUPP)",
-  location: "Phnom Penh, Cambodia 🇰🇭",
+  location: "Phnom Penh, Cambodia",
 
   building: [
     "WisGO: Cambodia adventure & AI travel discovery platform",
@@ -22,18 +22,19 @@ const puthy = {
     "Business process automation",
     "Microsoft Power Platform",
     "AI-assisted systems",
-    "Practical web engineering",
+    "UX/UI design & practical web engineering",
   ],
 
   tech: {
     frontend: ["TypeScript", "React", "HTML", "CSS"],
-    automation: ["Power Apps", "Power Automate", "SharePoint", "Power BI"],
-    tools: ["Git", "GitHub", "VS Code", "Vercel"],
+    design: ["Figma"],
+    powerPlatform: ["Power Apps", "Power Automate", "SharePoint", "Power BI"],
+    tools: ["Git", "GitHub", "VS Code", "Vercel", "Cloudflare Pages"],
   },
 };
 ```
 
-> *Engineering practical solutions. Enabling smarter workflows. Creating digital impact.*
+> *Engineering practical solutions. Enabling smarter workflows. Creating digital impact.* 🇰🇭
 
 ## 🚀 Featured Work
 
@@ -42,6 +43,15 @@ const puthy = {
 | 🌏 [**WisGO**](https://wis-go.vercel.app/) | Cambodia adventure and AI travel discovery platform, plus a UYFC entrepreneurship showcase |
 | 🏢 **Comin Khmere Digital Transformation & Laos Rollout** | Internal operations and regional Finance workflows built with Power Apps, Power Automate, SharePoint, and Power BI *(private / internal)* |
 | 🏆 [**Portfolio of DASLY**](https://lysorng-suon.vercel.app/) | Achievement showcase website built for Mr. Lysorng Suon |
+
+## ⚡ Power Platform & Automation
+
+| Tool | How I use it |
+|---|---|
+| ![Power Apps](https://img.shields.io/badge/POWER_APPS-742774?style=for-the-badge) | Business apps for internal operations and Finance teams |
+| ![Power Automate](https://img.shields.io/badge/POWER_AUTOMATE-0066FF?style=for-the-badge) | Automated workflows that replace manual, repetitive processes |
+| ![SharePoint](https://img.shields.io/badge/SHAREPOINT-0078D4?style=for-the-badge) | Document management, lists, and data hubs for teams |
+| ![Power BI](https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logoColor=black&labelColor=F2C811) | Dashboards and reporting for operations and Finance |
 
 ## 📬 Connect With Me
 
@@ -54,24 +64,29 @@ const puthy = {
 
 ## 🛠️ Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,html,css,js,git,github,vscode,vercel,cloudflare&perline=10" alt="Dev tools" />
-</p>
+**Web & Design**
 
 <p>
-  <img src="https://img.shields.io/badge/POWER_APPS-742774?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Apps" />
-  <img src="https://img.shields.io/badge/POWER_AUTOMATE-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" alt="Power Automate" />
-  <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/SHAREPOINT-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" alt="SharePoint" />
-  <img src="https://img.shields.io/badge/MICROSOFT_365-D83B01?style=for-the-badge&logo=microsoft365&logoColor=white" alt="Microsoft 365" />
+  <img src="https://skillicons.dev/icons?i=ts,react,html,css,js,figma,git,github,vscode,vercel,cloudflare&perline=11" alt="Dev and design tools" />
+</p>
+
+**Microsoft Power Platform**
+
+<p>
+  <img src="https://img.shields.io/badge/POWER_APPS-742774?style=for-the-badge" alt="Power Apps" />
+  <img src="https://img.shields.io/badge/POWER_AUTOMATE-0066FF?style=for-the-badge" alt="Power Automate" />
+  <img src="https://img.shields.io/badge/SHAREPOINT-0078D4?style=for-the-badge" alt="SharePoint" />
+  <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&labelColor=F2C811&color=F2C811" alt="Power BI" />
+  <img src="https://img.shields.io/badge/MICROSOFT_365-D83B01?style=for-the-badge" alt="Microsoft 365" />
+</p>
+
+**Design**
+
+<p>
+  <img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
 ## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=touch-sokhonputhy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=touch-sokhonputhy&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=touch-sokhonputhy&theme=tokyonight&hide_border=true" alt="GitHub streak" />
